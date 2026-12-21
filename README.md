@@ -38,5 +38,10 @@ A simple chatbot application that responds to user inputs using predefined rules
 
 ## Conclusion
 
+
+## Author
+
+Nagnath Jagdale
+
 These projects demonstrate practical Python programming concepts and application development skills gained during the internship.
 
